@@ -7,7 +7,7 @@
 
 ### Sobre Mim
 
-Sou um desenvolvedor **Full-Stack** em formação pelo **IFC Concórdia**, com um foco especial e paixão pelo **Back-end**. Adoro o desafio de construir lógicas robustas, estruturar bancos de dados e desenvolver rotas eficientes que fazem os sistemas funcionarem perfeitamente.
+Sou um desenvolvedor **Full-Stack** formado pelo **IFC Concórdia**, com um foco especial e paixão pelo **Back-end**. Adoro o desafio de construir lógicas robustas, estruturar bancos de dados e desenvolver rotas eficientes que fazem os sistemas funcionarem perfeitamente.
 
 -  Estudante de Técnico em Informática para Internet no **IFC Concórdia**.
 -  Especialista em **Back-end**, com foco em arquitetura de rotas e lógica de sistemas.
